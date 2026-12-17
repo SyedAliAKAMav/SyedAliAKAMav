@@ -1,5 +1,5 @@
 # 💫 About Me:
-MSc Artificial Intelligence graduate, engineer and founder based in London. I enjoy building at the intersection of AI, software engineering and real-world business problems. Currently exploring intelligent agents, machine learning, scalable data systems and early-stage ventures.<br><br>Curious by nature. Builder by choice. Always experimenting with what's next.
+MSc Artificial Intelligence graduate, engineer and founder based in London. I enjoy building at the intersection of AI, software engineering and real-world business problems. Currently exploring intelligent agents, machine learning, scalable data systems and early-stage ventures.<br><br>Curious by nature. Builder by choice. Always experimenting with what's next and I love money!
 
 
 # 💻 Tech Stack:
