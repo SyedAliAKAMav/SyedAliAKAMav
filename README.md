@@ -1,5 +1,23 @@
-# 💫 About Me:
-MSc Artificial Intelligence graduate, engineer and founder based in London. I enjoy building at the intersection of AI, software engineering and real-world business problems. Currently exploring intelligent agents, machine learning, scalable data systems and early-stage ventures.<br><br>Curious by nature. Builder by choice. Always experimenting with what's next and I love money!
+# About Me:
+Probably a recruiter reading this: Nobody else knows I have a GitHub. I do more than what's here, just never got round to uploading it, will do it gradually :/
+
+The lore:
+
+Valedictorian at school and college. Got into a top engineering uni, majored in rizz & girls. It is what it is.
+
+Eventually found something more interesting: money.
+
+Started an AI voice detection company. Got government-backed incubation and funding. Hit 92% accuracy, market wanted 97%. Did a whole Master's in AI about it. Now at 98% with zero customers. Elite engineering, questionable distribution.
+
+Friendship ended with academia, AI is my new friend.
+
+Built an AI visa agent for weak passport holders. Money's coming in. No complaints.
+
+Engineer. Founder. Occasional model (not the AI kind, professional Rizzler).
+
+Looking for something big to build, tbf bored at home:/
+
+📍 London · Chronically ambitious · Financially motivated
 
 
 # 💻 Tech Stack:
